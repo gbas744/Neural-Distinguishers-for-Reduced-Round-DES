@@ -1,0 +1,25 @@
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Manuscript sources, LaTeX templates, and submission archives (keep private / for Overleaf)
+springer_manuscript/
+code/check_latex.py
+*.zip
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

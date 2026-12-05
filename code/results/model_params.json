@@ -1,0 +1,9 @@
+{
+  "FCNN": 66178,
+  "CNN1D": 8546,
+  "CNN1D-Flatten": 246370,
+  "ResNet1D-GAP": 3378,
+  "ResNet1D": 69202,
+  "Transformer-Byte": 9410,
+  "Transformer-Nibble": 9794
+}
