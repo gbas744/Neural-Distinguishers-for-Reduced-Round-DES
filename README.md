@@ -150,7 +150,7 @@ If you use this codebase or experimental benchmarks in your research, please cit
 ```bibtex
 @article{jad2026des_neural,
   title   = {Neural Distinguishers for Reduced-Round DES: A Systematic Round-Threshold, Architectural, and Key-Regime Analysis},
-  author  = {Jad, Hussein Aly and Abdelfattah, Yasmin and Yasser, Habiba and Mohsen, Reem and Kashkoush, Mona},
+  author  = {Hussein Aly Jad and Abdelrahman Mohamed Youssef , Yasmin Abdelfattah, Habiba Yasser, Reem Mohsen, Mona Kashkoush},
   journal = {Manuscript submitted for publication},
   year    = {2026},
   url     = {https://github.com/gbas744/Neural-Distinguishers-for-Reduced-Round-DES}
